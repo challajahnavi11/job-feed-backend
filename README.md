@@ -1,4 +1,21 @@
-# job-feed-starter (practice repo for a hiring task)
+# Job Feed Backend
 
-A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
-Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `ISSUE.md`.
+A Python Flask API for a fresher-focused job feed using the 325 fictional job posts supplied with the assignment.
+
+### Features
+- Fresher eligibility filtering.
+- City normalization and duplicate removal.
+- Search jobs by city and role.
+- GET `/jobs?city=Pune&q=analyst` endpoint.
+- Results returned as JSON, sorted by newest posting date.
+
+### Run locally
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+### Run tests
+```bash
+pytest -q
+```
