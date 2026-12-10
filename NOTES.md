@@ -1,12 +1,11 @@
 # Notes
-
-- Fixed the initial issues related to city normalization, experience parsing, and case-insensitive duplicate handling.
-- Ran all available project tests and verified that they passed.
-- Implemented the backend search functionality and GET `/jobs` endpoint with AI-assisted guidance.
-- AI prompt: "How can I implement a search function that filters job listings based on city and role while maintaining the existing code structure?"
-- AI prompt: "Guide me through creating a GET `/jobs` endpoint that accepts query parameters and returns filtered results sorted by posting date."
-- Used AI assistance to understand deployment steps, configuration, and troubleshooting.
-- AI prompt: "Explain the deployment process step by step, including the required configuration and how to troubleshoot deployment issues."
-- Successfully deployed the application and verified that it works.
-- Limitation: The application currently works with the assignment's supplied fictional dataset; integration with live job sources was outside the scope of this task.
-- Reviewed and tested the implementation, using AI as a guidance tool rather than relying on generated output without verification.
+- Original issues: incorrect experience parsing, case-sensitive city normalization, and duplicate detection.
+- Updated the existing cleaning and fresher-filtering logic without changing the supplied tests.
+- Added `search(jobs, city=None, role_contains=None, fresher_only=True)` and a Flask GET `/jobs` endpoint.
+- AI prompt (backend): "How can I implement city and role-based filtering while maintaining the existing project structure?"
+- AI prompt (API): "How should I expose the search function through a GET endpoint and return filtered results sorted by posting date?"
+- AI prompt (deployment): "Guide me through deploying this Flask application and explain the required configuration and troubleshooting."
+- Used AI for targeted guidance, reviewed the suggestions, and verified the implementation.
+- Ran all available project tests and verified the deployed application.
+- Limitation: The application uses the supplied fictional dataset; live job-source integration was outside the task's scope.
+- Kept the starter structure; no separate alternative implementation was discarded.
